@@ -1,0 +1,502 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concept: Handcrafted Signature Portfolio — Sameer Sagvekar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAFAF5',
+            'paper-warm': '#F2EFE6',
+            'paper-pill': '#ECE8DD',
+            ink: '#1C1A17',
+            'ink-muted': '#57534E',
+            sienna: '#8F2D14',
+            'sienna-soft': '#F7E9E4',
+            sage: '#2F4D3D',
+            'sage-wash': '#EEF3EC',
+            linewarm: '#E4DFD3',
+          },
+          fontFamily: {
+            serif: ['"Newsreader"', 'serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .paper-wash {
+      background-color: #FAFAF5;
+      background-image:
+        radial-gradient(circle at 88% 12%, rgba(217, 232, 214, 0.55), transparent 42%),
+        radial-gradient(circle at 12% 28%, rgba(247, 233, 228, 0.45), transparent 38%);
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink font-body antialiased selection:bg-sienna selection:text-paper">
+  <div class="min-h-screen w-full overflow-x-clip paper-wash">
+
+    <!-- Top Bar with Avatar + Floating Pill Switcher -->
+    <header class="max-w-[1140px] mx-auto px-4 sm:px-8 pt-5 sm:pt-6 pb-4 flex items-center justify-between gap-2 sm:gap-4">
+      <a href="#" class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFTxA7pl7q_gqt1f4qtrsavX-dR9jiKIb26uNiy95f3r0ROHvvaBEqxUzbr_Op9ebA7qKlHN8EuyyRNwv-3lJk_6g1vSqqBtwJSKjHnYpCiyz_8e1eMwoxmCpHN8kFbPPu3kQ8TND9dOWnZtE3uqWW-ChL338A53KYz3EvUtwsYU7cBdJr7khjrQvsY8QE3p4EhqyVPp_lAGxcbeFAOBBY6i0Tu6vkrd_I8WZnkCFYAPOuaf9_Xse-5IsC" alt="Portrait of Sameer Sagvekar" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover border border-linewarm" data-stitch-original-src="85d817e1e5db5719===../../images/personal_portrait.jpg">
+        <div class="flex flex-col">
+          <span class="text-sm font-semibold text-ink leading-tight">Sameer <span class="hidden sm:inline">Sagvekar</span></span>
+          <span class="hidden sm:inline text-xs text-sage font-medium">Open to work • Mumbai</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-0.5 sm:gap-1 rounded-full bg-paper-pill p-1 sm:p-1.5 border border-linewarm">
+        <a href="#work" class="rounded-full bg-white px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold text-ink shadow-sm">Work</a>
+        <a href="#journey" class="rounded-full px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm font-medium text-ink-muted hover:text-ink transition-colors">Journey</a>
+        <a href="../concept-handcrafted-resume/ConceptHandcraftedResume.html" class="rounded-full px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm font-medium text-ink-muted hover:text-ink transition-colors">Resume</a>
+        <a href="#contact" class="rounded-full px-2.5 sm:px-3.5 py-1.5 text-xs sm:text-sm font-medium text-sienna hover:bg-white/70 transition-colors whitespace-nowrap">Say hello</a>
+      </nav>
+    </header>
+
+    <!-- Handcrafted Signature Hero -->
+    <section class="max-w-[1040px] mx-auto px-5 sm:px-8 pt-10 sm:pt-16 pb-16 sm:pb-24">
+      <div class="flex flex-col">
+        <p class="font-serif italic text-xl sm:text-2xl text-sienna pl-2 sm:pl-10">
+          Namaste! I am
+        </p>
+
+        <div class="w-full max-w-[780px] mx-auto my-2 sm:my-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCueKFfaBl4HVyFrh2-LutpZmKn3cGwxDe9BReIJ213t1i5QZEDebI2-fDQ4RWzYoUelkNyXv3to2nLfALupfXLuDIaDxgkt1pTpX5fF3g2LCeVCJcmsM62HO-90JlkT-cib2HGNQC8Tox4Bl3csKgkpv8cfM3Ujg7Ok2lrGGEhSvW1X3YNn7JAkvj0h-WhQYYfSXW5HXSL7-RKqHS6TJAp9nSGcDJDcndyaly6jCdy78NWCvDbbFYReODHbA" alt="Hand-painted watercolor lettering spelling Sameer with a Mumbai cutting chai glass" class="w-full h-auto object-contain mix-blend-multiply brightness-105 contrast-105" data-stitch-original-src="12252d1b9187b014===../../images/sameer_wordmark_art.jpg">
+        </div>
+
+        <div class="self-end max-w-md pt-2 sm:pr-8">
+          <h1 class="text-lg sm:text-xl font-medium text-ink leading-relaxed text-pretty">
+            Software developer in Mumbai. Understanding the world, building clean and thoughtful products through the parts.
+          </h1>
+        </div>
+
+        <div class="flex items-center justify-between pt-14 sm:pt-20 border-b border-linewarm pb-5">
+          <span class="text-xs font-medium text-ink-muted">MCA ’26 • Home Revise Intern</span>
+          <a href="#work" class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-ink hover:text-sienna transition-colors">
+            <span>Selected work</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work: Alternating Editorial Stories + Diptych -->
+    <section id="work" class="max-w-[1140px] mx-auto px-5 sm:px-8 py-12 sm:py-16">
+      <div class="flex flex-col gap-16 sm:gap-20">
+
+        <!-- Flagship 1: TRYON (Image Left, Story Right) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-7 rounded-3xl bg-sienna-soft/70 border border-linewarm p-4 sm:p-6">
+            <div class="rounded-2xl overflow-hidden aspect-[16/10] bg-paper">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXS63ocuaoX-fF3eBWv7CRTL4JFU7v6RaWWQZyFBTiyN7iSWYil0grEocJqCrfbE4t8JuAKIZdn1XASIVBA5t_8kLqzPM5DYTazNeKuxHMrJgFgCuX3qwgYZVXCTmBlVy4DtKrCMjzITC8eO6dP8AU4ETmmv1aml-ONMfAaFMlA5QF8jfAKbt1TDoJKRaARvjdl5LMwdJDBjGjGXfM15-enJ0UI4qvP7TsZ4kCfk7gRq8aDLwLjnNvhhOiJQ" alt="TRYON Virtual Wardrobe Experience" class="w-full h-full object-cover" data-stitch-original-src="b1bf2ff5c4a473fe===../../images/project_fieldnotes.jpg">
+            </div>
+          </div>
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span class="font-serif italic text-lg text-sienna tabular-nums">01</span>
+              <span class="h-px w-8 bg-linewarm" aria-hidden="true"></span>
+              <span class="text-xs font-semibold uppercase tracking-widest text-ink-muted tabular-nums">Virtual Wardrobe • 2026</span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink">TRYON</h2>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+              A personal virtual dressing room where you save your photo, organize a private wardrobe of outfits, and preview how clothes look together with a complete lookbook history.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="rounded-full bg-white border border-linewarm px-3 py-1 text-xs font-medium text-ink">Photo Try-On</span>
+              <span class="rounded-full bg-white border border-linewarm px-3 py-1 text-xs font-medium text-ink">Private Wardrobe</span>
+              <span class="rounded-full bg-white border border-linewarm px-3 py-1 text-xs font-medium text-ink">Lookbook History</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Flagship 2: Robotics Learning Space (Story Left, Image Right) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-5 order-2 lg:order-1 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span class="font-serif italic text-lg text-sage tabular-nums">02</span>
+              <span class="h-px w-8 bg-linewarm" aria-hidden="true"></span>
+              <span class="text-xs font-semibold uppercase tracking-widest text-ink-muted tabular-nums">Home Revise • 2026</span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink">Robotics Learning Space</h2>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+              A calm student companion built during my internship at Home Revise—bringing practical manuals, instructional videos, and hands-on STEM experiments into one distraction-free place.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="rounded-full bg-white border border-linewarm px-3 py-1 text-xs font-medium text-ink">Practical Manuals</span>
+              <span class="rounded-full bg-white border border-linewarm px-3 py-1 text-xs font-medium text-ink">Guided Videos</span>
+              <span class="rounded-full bg-white border border-linewarm px-3 py-1 text-xs font-medium text-ink">STEM Companion</span>
+            </div>
+          </div>
+          <div class="lg:col-span-7 order-1 lg:order-2 rounded-3xl bg-sage-wash border border-linewarm p-4 sm:p-6">
+            <div class="rounded-2xl overflow-hidden aspect-[16/10] bg-paper">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBV1xSyYYdGkMSDAG42yl1H-i8u5bJ37gOjmtLvFTffybO0smN3U88U9eplyH1lRmUmfeH1T5HVDDiAeZ4JgbXZ2AAN9TBkgJDRqbcw-9kRODHC6GXXbO9aCu2wHTkO6PBpXlTPkgIfhzQPNSaWtrdXJuGHkudx78cmrW4tMfCTxgnXcS5wXL1XNcjcAqEyT1M95O4-IUqIRqLdCzZRUSmUpFd8FZGK5sGgIICj8MaEZwZAjVa5xZESg" alt="Robotics Learning Space student companion" class="w-full h-full object-cover" data-stitch-original-src="14ce3d5118e8844a===../../images/project_kinfolk.jpg">
+            </div>
+          </div>
+        </article>
+
+        <!-- Adaptive Project Shelf (auto-balances for 1, 2, 3, 4+ additional projects) -->
+        <div id="project-shelf" class="grid grid-cols-1 md:grid-cols-6 gap-8 sm:gap-10 pt-2">
+          <!-- 03: Siddhi Electricals -->
+          <article data-project-card class="md:col-span-3 rounded-3xl bg-white border border-linewarm p-5 sm:p-6 flex flex-col gap-5">
+            <div class="rounded-2xl overflow-hidden aspect-[16/10] bg-paper-warm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBj7L_MBWwqLPkzeeHuiYD1jFv60qyWNnyiyaxTGrZiFkRRs0HjCpLrAlkpy4zoPPqNcHVjD0m5JwZ6INzzFc2AMmK2nOaN5N5dTNWDvcETPM9fl_eCWZaeB6sost1qHihBM4-98KjOtUQtKagKZO7coMTBWbPzi6aPu8C_1F2VQTwIDPUBeyEczqRVV3qo2lrzWsKn-TrKiTyZsnk5iRhncprmTIEE3weTUREMgrGjyOBHIbjJ" alt="Siddhi Electricals business website" class="w-full h-full object-cover" data-stitch-original-src="858a0a12c38d4f85===../../images/project_solis.jpg">
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-serif italic text-base text-sienna tabular-nums">03 • Client Website</span>
+                <span class="text-xs font-semibold text-ink-muted tabular-nums">2025</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-ink">Siddhi Electricals</h3>
+              <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+                A clean, responsive business presence crafted to present electrical services, capabilities, and client inquiries without visual noise.
+              </p>
+            </div>
+          </article>
+
+          <!-- 04: PDF Toolkit -->
+          <article data-project-card class="md:col-span-3 rounded-3xl bg-white border border-linewarm p-5 sm:p-6 flex flex-col gap-5">
+            <div class="rounded-2xl overflow-hidden aspect-[16/10] bg-paper-warm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQxSudPfUDVSQuZbElrEaPVCVomckPOZVn9F_DsfimY70WBSj6oIyDJQBleuOspzFUwFWAWA7ErUlFWxja4Q22OvPBaySw59gtGVuwpd8txP0dIN9PEgG81cZQK8W6i5q2x1l152HcghPCrYflTk96j6oUQr7cUEkUakPFheNwaKYZygtdkyuCLSa1-ztnwf-nd9QR39v0w5VZfSzxr9kJK_YcMcTHVbYt4kHRMSd4Az-VkztFyysELyJq" alt="PDF Toolkit document studio" class="w-full h-full object-cover" data-stitch-original-src="56c10731fccf1dad===../../images/project_monograph.jpg">
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-serif italic text-base text-sage tabular-nums">04 • Document Studio</span>
+                <span class="text-xs font-semibold text-ink-muted tabular-nums">2025</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-medium text-ink">PDF Toolkit</h3>
+              <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+                A distraction-free document studio uniting merge, split, compress, and organize workflows so everyday tasks finish in seconds.
+              </p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- My Info & Personal Story -->
+    <section id="about" class="max-w-[1140px] mx-auto px-5 sm:px-8 py-14 sm:py-20 border-t border-linewarm">
+      <div class="rounded-3xl bg-paper-warm border border-linewarm p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl overflow-hidden aspect-[3/4] border border-linewarm bg-paper">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFTxA7pl7q_gqt1f4qtrsavX-dR9jiKIb26uNiy95f3r0ROHvvaBEqxUzbr_Op9ebA7qKlHN8EuyyRNwv-3lJk_6g1vSqqBtwJSKjHnYpCiyz_8e1eMwoxmCpHN8kFbPPu3kQ8TND9dOWnZtE3uqWW-ChL338A53KYz3EvUtwsYU7cBdJr7khjrQvsY8QE3p4EhqyVPp_lAGxcbeFAOBBY6i0Tu6vkrd_I8WZnkCFYAPOuaf9_Xse-5IsC" alt="Sameer working with a notebook and coffee by a sunlit window" class="w-full h-full object-cover" data-stitch-original-src="85d817e1e5db5719===../../images/personal_portrait.jpg">
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col gap-6">
+          <div class="flex items-center justify-between gap-4 flex-wrap">
+            <p class="text-xs font-semibold uppercase tracking-widest text-sienna">About me</p>
+            <span class="rounded-full bg-sage-wash border border-linewarm px-3.5 py-1 text-xs font-semibold text-sage">Based in Mumbai, India</span>
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink leading-snug text-balance">
+            I’m Sameer Sagvekar—a developer who cares deeply about how software <span class="italic text-sienna">feels</span> to use.
+          </h2>
+
+          <p class="text-sm sm:text-base text-ink-muted leading-relaxed text-pretty">
+            Currently completing my Master of Computer Applications at K J Somaiya Institute of Management and interning at Home Revise, I enjoy turning complex ideas into calm, approachable web products. Outside of shipping code, I’ve led creative teams at college festivals and spent plenty of hours sketching interfaces over chai.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 border-t border-linewarm">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-ink-muted">Current role</p>
+              <p class="text-sm font-semibold text-ink mt-1">Software &amp; IoT Intern</p>
+              <p class="text-xs text-sage mt-0.5">Home Revise</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-ink-muted">Focus</p>
+              <p class="text-sm font-semibold text-ink mt-1">Clean Web Products</p>
+              <p class="text-xs text-ink-muted mt-0.5">Human-friendly UI</p>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-ink-muted">Availability</p>
+              <p class="text-sm font-semibold text-ink mt-1">Open to roles</p>
+              <p class="text-xs text-sienna mt-0.5">Full-time &amp; freelance</p>
+            </div>
+          </div>
+
+          <div class="pt-1">
+            <a href="../concept-handcrafted-resume/ConceptHandcraftedResume.html" class="inline-flex items-center gap-2 rounded-full bg-ink text-paper px-5 py-2.5 text-sm font-semibold hover:bg-sienna transition-colors">
+              <span>View full resume</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Timeline & Academic Background -->
+    <section id="journey" class="max-w-[1140px] mx-auto px-5 sm:px-8 py-14 sm:py-20 border-t border-linewarm">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Career Timeline (7 cols) -->
+        <div class="lg:col-span-7 flex flex-col gap-7">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-sienna">Career timeline</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink mt-1">Where I’ve contributed</h2>
+          </div>
+
+          <div class="relative pl-6 border-l border-linewarm flex flex-col gap-8">
+            <div class="relative flex flex-col gap-1.5">
+              <span class="w-3 h-3 rounded-full bg-sienna border-2 border-paper absolute -left-[30px] top-1.5" aria-hidden="true"></span>
+              <span class="text-xs font-semibold text-sienna tabular-nums">Dec 2025 — Jun 2026</span>
+              <h3 class="text-lg font-semibold text-ink">Software &amp; IoT Developer Intern</h3>
+              <p class="text-sm font-medium text-sage">Home Revise</p>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                Building interactive learning spaces, practical manuals, and connected classroom tools for students.
+              </p>
+            </div>
+
+            <div class="relative flex flex-col gap-1.5">
+              <span class="w-3 h-3 rounded-full bg-ink-muted border-2 border-paper absolute -left-[30px] top-1.5" aria-hidden="true"></span>
+              <span class="text-xs font-semibold text-ink-muted tabular-nums">2024 — 2026</span>
+              <h3 class="text-lg font-semibold text-ink">Co-Head, Creatives Team</h3>
+              <p class="text-sm font-medium text-ink">ICON, K J Somaiya</p>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                Led visual storytelling, event identity, and creative direction for the flagship annual festival.
+              </p>
+            </div>
+
+            <div class="relative flex flex-col gap-1.5">
+              <span class="w-3 h-3 rounded-full bg-ink-muted border-2 border-paper absolute -left-[30px] top-1.5" aria-hidden="true"></span>
+              <span class="text-xs font-semibold text-ink-muted tabular-nums">2022 — 2023</span>
+              <h3 class="text-lg font-semibold text-ink">Co-Head</h3>
+              <p class="text-sm font-medium text-ink">Iterationz, SIES College</p>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                Co-organized student workshops, collaborative showcases, and community initiatives across campus.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Academic Background (5 cols) -->
+        <div class="lg:col-span-5 flex flex-col gap-7">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-sienna">Academic background</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink mt-1">Education</h2>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div class="rounded-2xl bg-sage-wash border border-linewarm p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-sage tabular-nums">2024 — 2026</span>
+                <span class="rounded-full bg-white border border-linewarm text-sage px-3 py-0.5 text-xs font-bold tabular-nums">CGPA 8.11</span>
+              </div>
+              <h3 class="font-serif text-xl font-medium text-ink">Master of Computer Applications (MCA)</h3>
+              <p class="text-sm text-ink-muted">K J Somaiya Institute of Management, Mumbai</p>
+            </div>
+
+            <div class="rounded-2xl bg-white border border-linewarm p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-ink-muted tabular-nums">2021 — 2024</span>
+                <span class="rounded-full bg-paper-warm border border-linewarm text-ink px-3 py-0.5 text-xs font-semibold tabular-nums">CGPA 7.22</span>
+              </div>
+              <h3 class="font-serif text-xl font-medium text-ink">B.Sc. in Information Technology</h3>
+              <p class="text-sm text-ink-muted">SIES College of Arts, Science &amp; Commerce, University of Mumbai</p>
+            </div>
+
+            <div class="rounded-2xl bg-paper-warm border border-linewarm p-5 flex items-center gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtitcpWIVw6O9Zbh2LzsPRogCEEsJSY5Vt8IDulkwKX55coGUgMExT7lUEtY-NnwKIgDVGJQ2ePTX2cwSjOGJYIf2w_sSb-yzcLtN4HTkndP6RKxmqjUiS5Fb-M8mpmljkaMEsv_0iBTeMq1AQl9hjXixijygYRUycCKMiA12UlK62gIFUta5Mlwe4TNHBDeYoHhs6VUdcsvYl1pqy2Lj-lhS-U6ExL-5i3cZP1CRBxiLbFd_lkTGCAJL-" alt="Sketchbook and chai illustration" class="w-16 h-16 rounded-xl object-contain mix-blend-multiply shrink-0" data-stitch-original-src="e30772799d0a310f===../../images/mumbai_desk_sketch.jpg">
+              <p class="font-serif italic text-sm text-ink leading-snug">
+                “Learning by building real things for real people.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Writing & Notes (Expandable Marginalia) -->
+    <section id="notes" class="max-w-[1140px] mx-auto px-5 sm:px-8 py-14 sm:py-20 border-t border-linewarm">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-4 flex flex-col gap-3">
+          <p class="text-xs font-semibold uppercase tracking-widest text-sienna">Writing &amp; notes</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink">Things I’m thinking about</h2>
+          <p class="text-sm text-ink-muted leading-relaxed">
+            Short, honest reflections on clarity, restraint, and making software feel approachable.
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col divide-y divide-linewarm border-y border-linewarm">
+          <details class="group py-5" open>
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-ink group-hover:text-sienna transition-colors">
+                Why everyday software shouldn’t feel techy
+              </span>
+              <span class="material-symbols-outlined text-ink-muted group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed pt-3 pr-8">
+              Most people opening a wardrobe app or a student portal just want to finish their task calmly. Warm typography, clear spacing, and honest words always beat noisy dashboards.
+            </p>
+          </details>
+
+          <details class="group py-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-ink group-hover:text-sienna transition-colors">
+                Designing Robotics Learning Space for focus
+              </span>
+              <span class="material-symbols-outlined text-ink-muted group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed pt-3 pr-8">
+              Putting practical manuals and guided videos side by side removes friction so students spend less time hunting for links and more time building.
+            </p>
+          </details>
+
+          <details class="group py-5">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+              <span class="font-serif text-xl sm:text-2xl font-medium text-ink group-hover:text-sienna transition-colors">
+                Lessons from leading Creatives at ICON
+              </span>
+              <span class="material-symbols-outlined text-ink-muted group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span>
+            </summary>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed pt-3 pr-8">
+              Co-heading Creatives taught me that strong direction is mostly listening well, keeping people aligned, and caring about the final 10% of polish.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Collaboration Form -->
+    <section id="contact" class="max-w-[1140px] mx-auto px-5 sm:px-8 py-14 sm:py-20 border-t border-linewarm">
+      <div class="rounded-3xl bg-paper-warm border border-linewarm p-6 sm:p-10 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+        <div class="lg:col-span-5 flex flex-col justify-between gap-8">
+          <div class="flex flex-col gap-3">
+            <p class="text-xs font-semibold uppercase tracking-widest text-sienna">Say hello</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-ink leading-tight">
+              Let’s build something thoughtful together.
+            </h2>
+            <p class="text-sm sm:text-base text-ink-muted leading-relaxed">
+              Reach out for full-time software roles, freelance websites, or creative collaborations.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-3 pt-4 border-t border-linewarm text-sm">
+            <a href="mailto:sagvekarsameer2025@gmail.com" class="flex items-center gap-3 text-ink hover:text-sienna transition-colors">
+              <span class="material-symbols-outlined text-sienna text-lg" aria-hidden="true">mail</span>
+              <span>sagvekarsameer2025@gmail.com</span>
+            </a>
+            <div class="flex items-center gap-3 text-ink-muted">
+              <span class="material-symbols-outlined text-sienna text-lg" aria-hidden="true">language</span>
+              <span>samir.cc</span>
+            </div>
+            <div class="flex items-center gap-3 text-ink-muted">
+              <span class="material-symbols-outlined text-sienna text-lg" aria-hidden="true">location_on</span>
+              <span>Mumbai, India</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="collab-form" class="lg:col-span-7 flex flex-col gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted">Your name</span>
+              <input type="text" required placeholder="Aarav Mehta" class="rounded-xl bg-white border border-linewarm px-4 py-3 text-sm text-ink placeholder:text-ink-muted/60 focus:border-sienna focus:ring-0">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted">Email address</span>
+              <input type="email" required placeholder="aarav@studio.in" class="rounded-xl bg-white border border-linewarm px-4 py-3 text-sm text-ink placeholder:text-ink-muted/60 focus:border-sienna focus:ring-0">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted">What are we working on?</span>
+            <select class="rounded-xl bg-white border border-linewarm px-4 py-3 text-sm text-ink focus:border-sienna focus:ring-0">
+              <option>Full-time Software Role</option>
+              <option>Freelance Website or Product</option>
+              <option>Creative Collaboration</option>
+              <option>Just saying hello</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="text-xs font-semibold uppercase tracking-wider text-ink-muted">Your message</span>
+            <textarea rows="4" required placeholder="Tell me a little about what you&#39;re building..." class="rounded-xl bg-white border border-linewarm px-4 py-3 text-sm text-ink placeholder:text-ink-muted/60 focus:border-sienna focus:ring-0"></textarea>
+          </label>
+
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+            <button type="submit" class="inline-flex items-center gap-2 rounded-full bg-ink text-paper px-6 py-3 text-sm font-semibold hover:bg-sienna transition-colors">
+              <span>Send note</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+            </button>
+            <p id="form-status" class="text-sm font-medium text-sage hidden" role="status">
+              Thanks! Your note is ready—feel free to also reach out directly at sagvekarsameer2025@gmail.com.
+            </p>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="max-w-[1140px] mx-auto px-5 sm:px-8 py-8 border-t border-linewarm flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-muted">
+      <p>© 2026 Sameer Sagvekar • Understanding the world</p>
+      <div class="flex items-center gap-6">
+        <a href="#work" class="hover:text-ink transition-colors">Work</a>
+        <a href="#about" class="hover:text-ink transition-colors">About</a>
+        <a href="#journey" class="hover:text-ink transition-colors">Journey</a>
+        <a href="#contact" class="hover:text-ink transition-colors">Contact</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const balanceProjectShelf = () => {
+      const shelf = document.getElementById('project-shelf');
+      if (!shelf) return;
+      const cards = Array.from(shelf.querySelectorAll('[data-project-card]'));
+      const count = cards.length;
+      if (!count) return;
+
+      cards.forEach((card) => {
+        card.classList.remove('md:col-span-2', 'md:col-span-3', 'md:col-span-6');
+      });
+
+      if (count === 1) {
+        cards[0].classList.add('md:col-span-6');
+      } else if (count === 2 || count === 4) {
+        cards.forEach((c) => c.classList.add('md:col-span-3'));
+      } else {
+        const remainder = count % 3;
+        const fullRowsCount = remainder === 0 ? count : count - (remainder === 1 ? 4 : 2);
+        cards.forEach((card, i) => {
+          card.classList.add(i < fullRowsCount ? 'md:col-span-2' : 'md:col-span-3');
+        });
+      }
+    };
+
+    balanceProjectShelf();
+    window.balanceProjectShelf = balanceProjectShelf;
+
+    const shelfEl = document.getElementById('project-shelf');
+    if (shelfEl && typeof MutationObserver !== 'undefined') {
+      new MutationObserver(balanceProjectShelf).observe(shelfEl, { childList: true });
+    }
+
+    const form = document.getElementById('collab-form');
+    const statusEl = document.getElementById('form-status');
+    if (form && statusEl) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        statusEl.classList.remove('hidden');
+        form.reset();
+      });
+    }
+  </script>
+
+
+</body></html>

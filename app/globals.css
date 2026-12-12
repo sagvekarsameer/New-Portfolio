@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FAFAF5;
+  --color-paper-warm: #F2EFE6;
+  --color-paper-pill: #ECE8DD;
+  --color-ink: #1C1A17;
+  --color-ink-muted: #57534E;
+  --color-sienna: #8F2D14;
+  --color-sienna-soft: #F7E9E4;
+  --color-sage: #2F4D3D;
+  --color-sage-wash: #EEF3EC;
+  --color-linewarm: #E4DFD3;
+
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-body: var(--font-jakarta), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAFAF5;
+    color: #1C1A17;
+  }
+
+  body {
+    background-color: #FAFAF5;
+    color: #1C1A17;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #8F2D14;
+    color: #FAFAF5;
+  }
+}
+
+.paper-wash {
+  background-color: #FAFAF5;
+  background-image:
+    radial-gradient(circle at 88% 12%, rgba(217, 232, 214, 0.55), transparent 42%),
+    radial-gradient(circle at 12% 28%, rgba(247, 233, 228, 0.45), transparent 38%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body,
+  .paper-wash {
+    background: #FFFFFF !important;
+    background-image: none !important;
+  }
+}
